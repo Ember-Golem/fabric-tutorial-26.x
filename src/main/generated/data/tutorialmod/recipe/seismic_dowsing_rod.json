@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "aetherite",
+  "key": {
+    "B": "tutorialmod:aetherite_ingot",
+    "R": "tutorialmod:resonance_shard",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    " B ",
+    " RB",
+    "S  "
+  ],
+  "result": {
+    "id": "tutorialmod:seismic_dowsing_rod"
+  }
+}

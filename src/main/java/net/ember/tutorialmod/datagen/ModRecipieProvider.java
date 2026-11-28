@@ -8,6 +8,7 @@ import net.minecraft.core.HolderLookup;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.RecipeProvider;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.CookingBookCategory;
 import net.minecraft.world.level.ItemLike;
 
@@ -48,6 +49,16 @@ public class ModRecipieProvider extends FabricRecipeProvider {
                         .pattern("B ")
                         .define('R',ModItems.RESONANCE_SHARD)
                         .define('B',ModItems.AETHERITE_INGOT)
+                        .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
+                        .group("aetherite")
+                        .save(output);
+                shaped(RecipeCategory.TOOLS,ModItems.SEISMIC_DOWSING_ROD)
+                        .pattern(" B ")
+                        .pattern(" RB")
+                        .pattern("S  ")
+                        .define('R',ModItems.RESONANCE_SHARD)
+                        .define('B',ModItems.AETHERITE_INGOT)
+                        .define('S', Items.STICK)
                         .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
                         .group("aetherite")
                         .save(output);

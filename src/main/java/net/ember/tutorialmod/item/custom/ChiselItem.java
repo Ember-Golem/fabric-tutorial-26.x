@@ -1,6 +1,11 @@
 package net.ember.tutorialmod.item.custom;
 
 import net.ember.tutorialmod.item.ModItems;
+import net.minecraft.core.BlockPos;
+import net.minecraft.network.chat.Component;
+import net.minecraft.network.chat.MutableComponent;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Inventory;
@@ -29,6 +34,8 @@ public class ChiselItem extends Item {
     public ChiselItem(Properties properties) {
         super(properties);
     }
+    MutableComponent Resonanceshardnotfound = Component.literal("Resonance Shard Not Found").withColor(0xFF5555);
+
 
     private static final Map<Block, Block> CHISEL_MAP = Map.ofEntries(
             Map.entry(Blocks.STONE, Blocks.STONE_BRICKS),
@@ -54,6 +61,9 @@ public class ChiselItem extends Item {
             ItemStack shardStack = findResonanceShard(player);
 
             // Stop here if they don't have a shard AND aren't in Creative mode
+            if (shardStack.isEmpty() && (!level.isClientSide())) {
+                player.sendOverlayMessage(Resonanceshardnotfound);
+            }
             if (shardStack.isEmpty() && !player.getAbilities().instabuild) {
                 return InteractionResult.FAIL;
             }
@@ -69,6 +79,10 @@ public class ChiselItem extends Item {
 
                 // 3. Damage the chisel durability
                 context.getItemInHand().hurtAndBreak(1, player, context.getHand());
+                BlockPos pos = player.getOnPos();
+                level.playSound(null,pos,
+                        SoundEvents.AMETHYST_BLOCK_RESONATE,
+                        SoundSource.PLAYERS,1.0f,1.0f);
             }
 
             return InteractionResult.SUCCESS;

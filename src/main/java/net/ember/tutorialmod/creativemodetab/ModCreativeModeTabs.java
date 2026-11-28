@@ -28,6 +28,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.AETHERITE_ORE);
                         output.accept(ModBlocks.DEEPSLATE_AETHERITE_ORE);
                         output.accept(ModItems.CHISEL);
+                        output.accept(ModItems.SEISMIC_DOWSING_ROD);
                     })
                     .build()
             );

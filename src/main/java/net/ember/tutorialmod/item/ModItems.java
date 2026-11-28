@@ -2,6 +2,7 @@ package net.ember.tutorialmod.item;
 
 import net.ember.tutorialmod.TutorialMod;
 import net.ember.tutorialmod.item.custom.ChiselItem;
+import net.ember.tutorialmod.item.custom.SeismicDowsingRodItem;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -22,7 +23,8 @@ public class ModItems {
     public static final Item RAW_AETHERITE = registeritem("raw_aetherite", Item::new);
     public static final Item INFUSED_AETHERITE_CORE = registeritem("infused_aetherite_core", Item::new);
 
-    public static final Item CHISEL = registeritem("chisel",properties -> new ChiselItem(properties.durability(32)));
+    public static final Item CHISEL = registeritem("chisel",properties -> new ChiselItem(properties.durability(64)));
+    public static final Item SEISMIC_DOWSING_ROD = registeritem("seismic_dowsing_rod",properties -> new SeismicDowsingRodItem(properties.durability(64)));
 
 
 
@@ -50,6 +52,7 @@ public class ModItems {
 
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.TOOLS_AND_UTILITIES).register(output -> {
             output.accept(CHISEL);
+            output.accept(SEISMIC_DOWSING_ROD);
         });
     }
 }
