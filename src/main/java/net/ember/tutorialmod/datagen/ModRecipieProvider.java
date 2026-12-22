@@ -97,11 +97,21 @@ public class ModRecipieProvider extends FabricRecipeProvider {
                         .save(output);
                 slab(RecipeCategory.BUILDING_BLOCKS,ModBlocks.AETHERITE_SLAB,ModBlocks.AETHERITE_BLOCK);
 
-                buttonBuilder(ModBlocks.AETHERITE_BUTTON,Ingredient.of(ModBlocks.AETHERITE_BLOCK))
-                        .unlockedBy(getHasName(ModBlocks.AETHERITE_BLOCK),has(ModBlocks.AETHERITE_BLOCK))
+                buttonBuilder(ModBlocks.AETHERITE_BUTTON,Ingredient.of(ModItems.AETHERITE_INGOT))
+                        .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
                         .group("aetherite")
                         .save(output);
-                pressurePlate(ModBlocks.AETHERITE_PRESSURE_PLATE,ModBlocks.AETHERITE_BLOCK);
+                pressurePlate(ModBlocks.AETHERITE_PRESSURE_PLATE,ModItems.AETHERITE_INGOT);
+
+                fenceBuilder(ModBlocks.AETHERITE_FENCE,Ingredient.of(ModItems.AETHERITE_INGOT))
+                        .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
+                        .group("aetherite")
+                        .save(output);
+                fenceGateBuilder(ModBlocks.AETHERITE_FENCE_GATE,Ingredient.of(ModItems.AETHERITE_INGOT))
+                        .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
+                        .group("aetherite")
+                        .save(output);
+                wall(RecipeCategory.BUILDING_BLOCKS,ModBlocks.AETHERITE_WALL,ModBlocks.AETHERITE_BLOCK);
             }
         };
     }

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "tutorialmod:block/aetherite_block",
+    "side": "tutorialmod:block/aetherite_block",
+    "top": "tutorialmod:block/aetherite_block"
+  }
+}

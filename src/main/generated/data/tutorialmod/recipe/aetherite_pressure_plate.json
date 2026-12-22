@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": "tutorialmod:aetherite_ingot"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "tutorialmod:aetherite_pressure_plate"
+  }
+}

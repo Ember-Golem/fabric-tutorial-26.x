@@ -36,6 +36,9 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.AETHERITE_STAIRS);
                         output.accept(ModBlocks.AETHERITE_SLAB);
                         output.accept(ModBlocks.AETHERITE_BUTTON);
+                        output.accept(ModBlocks.AETHERITE_FENCE);
+                        output.accept(ModBlocks.AETHERITE_FENCE_GATE);
+                        output.accept(ModBlocks.AETHERITE_WALL);
                         output.accept(ModBlocks.AETHERITE_PRESSURE_PLATE);
 
                     })

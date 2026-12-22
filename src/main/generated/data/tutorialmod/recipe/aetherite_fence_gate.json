@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "aetherite",
+  "key": {
+    "#": "minecraft:stick",
+    "W": "tutorialmod:aetherite_ingot"
+  },
+  "pattern": [
+    "#W#",
+    "#W#"
+  ],
+  "result": {
+    "id": "tutorialmod:aetherite_fence_gate"
+  }
+}

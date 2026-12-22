@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "tutorialmod:block/aetherite_slab"
+    },
+    "type=double": {
+      "model": "tutorialmod:block/aetherite_block"
+    },
+    "type=top": {
+      "model": "tutorialmod:block/aetherite_slab_top"
+    }
+  }
+}

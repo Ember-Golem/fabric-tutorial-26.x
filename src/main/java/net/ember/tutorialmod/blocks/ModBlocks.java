@@ -21,6 +21,7 @@ import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
+import net.minecraft.world.level.block.state.properties.WoodType;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 
@@ -47,6 +48,7 @@ public class ModBlocks {
 
     public static final Block AETHERITE_BUTTON = registerBlock("aetherite_button",properties -> new ButtonBlock(BlockSetType.IRON,20,properties
             .strength(2f)
+            .noCollision()
             .sound(SoundType.NETHERITE_BLOCK)));
 
     public static final Block AETHERITE_PRESSURE_PLATE = registerBlock("aetherite_pressure_plate",properties -> new PressurePlateBlock(BlockSetType.IRON,properties
@@ -56,6 +58,18 @@ public class ModBlocks {
             .noCollision()
             .strength(0.5F)
             .pushReaction(PushReaction.DESTROY)));
+
+    public static final Block AETHERITE_FENCE = registerBlock("aetherite_fence",properties -> new FenceBlock(properties
+            .strength(3f)
+            .sound(SoundType.NETHERITE_BLOCK)));
+
+    public static final Block AETHERITE_FENCE_GATE = registerBlock("aetherite_fence_gate",properties -> new FenceGateBlock(WoodType.OAK,properties
+            .strength(3f)
+            .sound(SoundType.NETHERITE_BLOCK)));
+
+    public static final Block AETHERITE_WALL = registerBlock("aetherite_wall",properties -> new WallBlock(properties
+            .strength(3f)
+            .sound(SoundType.NETHERITE_BLOCK)));
 
     public static final Block RAW_AETHERITE_BLOCK = registerBlock("raw_aetherite_block",properties -> new Block(properties
             .strength(3f)

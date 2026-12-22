@@ -91,7 +91,11 @@ public class ModModelProvider extends FabricModelProvider {
                 .stairs(ModBlocks.AETHERITE_STAIRS)
                 .button(ModBlocks.AETHERITE_BUTTON)
                 .pressurePlate(ModBlocks.AETHERITE_PRESSURE_PLATE)
+                .fence(ModBlocks.AETHERITE_FENCE)
+                .fenceGate(ModBlocks.AETHERITE_FENCE_GATE)
+                .wall(ModBlocks.AETHERITE_WALL)
                 .slab(ModBlocks.AETHERITE_SLAB);
+
 
 
     }

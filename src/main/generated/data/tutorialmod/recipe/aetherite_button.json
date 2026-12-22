@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "aetherite",
+  "ingredients": [
+    "tutorialmod:aetherite_ingot"
+  ],
+  "result": {
+    "id": "tutorialmod:aetherite_button"
+  }
+}

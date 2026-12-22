@@ -39,5 +39,9 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
         valueLookupBuilder(BlockTags.SLABS).add(ModBlocks.AETHERITE_SLAB);
         valueLookupBuilder(BlockTags.BUTTONS).add(ModBlocks.AETHERITE_BUTTON);
         valueLookupBuilder(BlockTags.PRESSURE_PLATES).add(ModBlocks.AETHERITE_PRESSURE_PLATE);
+        valueLookupBuilder(BlockTags.FENCES).add(ModBlocks.AETHERITE_FENCE);
+        valueLookupBuilder(BlockTags.FENCE_GATES).add(ModBlocks.AETHERITE_FENCE_GATE);
+        valueLookupBuilder(BlockTags.WALLS).add(ModBlocks.AETHERITE_WALL);
+
     }
 }
