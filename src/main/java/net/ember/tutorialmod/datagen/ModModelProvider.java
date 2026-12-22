@@ -6,10 +6,13 @@ import net.fabricmc.fabric.api.client.datagen.v1.provider.FabricModelProvider;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
-import net.minecraft.client.data.models.model.ModelTemplate;
-import net.minecraft.client.data.models.model.ModelTemplates;
+import net.minecraft.client.data.models.model.*;
 
 public class ModModelProvider extends FabricModelProvider {
+    TextureMapping magicBlockTextures = new TextureMapping()
+            .put(TextureSlot.TOP, TextureMapping.getBlockTexture(ModBlocks.MAGIC_BLOCK, "_top"))
+            .put(TextureSlot.SIDE, TextureMapping.getBlockTexture(ModBlocks.MAGIC_BLOCK, "_side"))
+            .put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(ModBlocks.MAGIC_BLOCK, "_side"));
 
 
     public ModModelProvider(FabricPackOutput output) {
@@ -24,7 +27,20 @@ public class ModModelProvider extends FabricModelProvider {
         blockModelGenerators.createTrivialCube(ModBlocks.DEEPSLATE_AETHERITE_ORE);
         blockModelGenerators.createTrivialCube(ModBlocks.RESONANCE_ORE);
         blockModelGenerators.createTrivialCube(ModBlocks.DEEPSLATE_RESONANCE_ORE);
+        blockModelGenerators.createTrivialBlock(
+                ModBlocks.MAGIC_BLOCK,
+                TexturedModel.createDefault(
+                        block -> new TextureMapping()
+                                .put(TextureSlot.TOP, TextureMapping.getBlockTexture(block, "_top"))
+                                .put(TextureSlot.SIDE, TextureMapping.getBlockTexture(block, "_side"))
+                                .put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(block, "_side")),
+                        ModelTemplates.CUBE_BOTTOM_TOP
+                )
+        );
+
+
     }
+
 
     @Override
     public void generateItemModels(ItemModelGenerators itemModelGenerators) {

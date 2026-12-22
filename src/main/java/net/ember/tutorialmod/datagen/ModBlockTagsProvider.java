@@ -21,7 +21,8 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.DEEPSLATE_AETHERITE_ORE)
                 .add(ModBlocks.RAW_AETHERITE_BLOCK)
                 .add(ModBlocks.RESONANCE_ORE)
-                .add(ModBlocks.DEEPSLATE_RESONANCE_ORE);
+                .add(ModBlocks.DEEPSLATE_RESONANCE_ORE)
+                .add(ModBlocks.MAGIC_BLOCK);
 
         valueLookupBuilder(BlockTags.NEEDS_DIAMOND_TOOL)
                 .add(ModBlocks.AETHERITE_ORE)

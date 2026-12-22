@@ -62,6 +62,16 @@ public class ModRecipieProvider extends FabricRecipeProvider {
                         .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
                         .group("aetherite")
                         .save(output);
+                shaped(RecipeCategory.TOOLS,ModBlocks.MAGIC_BLOCK)
+                        .pattern("RBR")
+                        .pattern("RCR")
+                        .pattern("RBR")
+                        .define('R',ModItems.RESONANCE_SHARD)
+                        .define('B',ModItems.AETHERITE_INGOT)
+                        .define('C',ModItems.INFUSED_AETHERITE_CORE)
+                        .unlockedBy(getHasName(ModItems.INFUSED_AETHERITE_CORE),has(ModItems.INFUSED_AETHERITE_CORE))
+                        .group("aetherite")
+                        .save(output);
 
                 shapeless(RecipeCategory.MISC,ModItems.RAW_AETHERITE,9)
                         .requires(ModBlocks.RAW_AETHERITE_BLOCK)

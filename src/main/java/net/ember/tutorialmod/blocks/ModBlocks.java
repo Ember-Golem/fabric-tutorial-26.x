@@ -2,6 +2,7 @@ package net.ember.tutorialmod.blocks;
 
 import com.mojang.datafixers.types.Func;
 import net.ember.tutorialmod.TutorialMod;
+import net.ember.tutorialmod.blocks.custom.MagicBlock;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -48,6 +49,11 @@ public class ModBlocks {
             .strength(4f)
             .requiresCorrectToolForDrops()
             .sound(SoundType.DEEPSLATE)));
+
+    public static final Block MAGIC_BLOCK = registerBlock("magic_block",properties -> new MagicBlock(properties
+            .strength(2f)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.AMETHYST)));
 
 
     private static Block registerBlock(String name , Function<BlockBehaviour.Properties,Block>function){
