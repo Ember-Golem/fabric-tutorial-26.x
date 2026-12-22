@@ -62,7 +62,7 @@ public class ModRecipieProvider extends FabricRecipeProvider {
                         .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
                         .group("aetherite")
                         .save(output);
-                shaped(RecipeCategory.TOOLS,ModBlocks.MAGIC_BLOCK)
+                shaped(RecipeCategory.BUILDING_BLOCKS,ModBlocks.MAGIC_BLOCK)
                         .pattern("RBR")
                         .pattern("RCR")
                         .pattern("RBR")
@@ -70,6 +70,16 @@ public class ModRecipieProvider extends FabricRecipeProvider {
                         .define('B',ModItems.AETHERITE_INGOT)
                         .define('C',ModItems.INFUSED_AETHERITE_CORE)
                         .unlockedBy(getHasName(ModItems.INFUSED_AETHERITE_CORE),has(ModItems.INFUSED_AETHERITE_CORE))
+                        .group("aetherite")
+                        .save(output);
+
+                shaped(RecipeCategory.BUILDING_BLOCKS,ModBlocks.SEISMIC_LAUNCHPAD)
+                        .pattern(" B ")
+                        .pattern(" C ")
+                        .pattern(" B ")
+                        .define('B',ModItems.AETHERITE_INGOT)
+                        .define('C',Items.SLIME_BLOCK)
+                        .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
                         .group("aetherite")
                         .save(output);
 

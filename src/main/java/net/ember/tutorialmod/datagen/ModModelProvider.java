@@ -1,11 +1,15 @@
 package net.ember.tutorialmod.datagen;
 
 import net.ember.tutorialmod.blocks.ModBlocks;
+import net.ember.tutorialmod.blocks.custom.SeismicLaunchpadBlock;
 import net.ember.tutorialmod.item.ModItems;
 import net.fabricmc.fabric.api.client.datagen.v1.provider.FabricModelProvider;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
+import net.minecraft.client.data.models.MultiVariant;
+import net.minecraft.client.data.models.blockstates.MultiVariantGenerator;
+import net.minecraft.client.data.models.blockstates.PropertyDispatch;
 import net.minecraft.client.data.models.model.*;
 
 public class ModModelProvider extends FabricModelProvider {
@@ -21,6 +25,38 @@ public class ModModelProvider extends FabricModelProvider {
 
     @Override
     public void generateBlockStateModels(BlockModelGenerators blockModelGenerators) {
+        MultiVariant Charge0 = BlockModelGenerators.plainVariant(
+                ModelTemplates.CUBE_ALL.createWithSuffix(
+                        ModBlocks.SEISMIC_LAUNCHPAD,"_0",
+                        TextureMapping.cube(TextureMapping.getBlockTexture(ModBlocks.SEISMIC_LAUNCHPAD, "_0")),
+                        blockModelGenerators.modelOutput
+                )
+        );
+
+        MultiVariant Charge1 = BlockModelGenerators.plainVariant(
+                ModelTemplates.CUBE_ALL.createWithSuffix(
+                        ModBlocks.SEISMIC_LAUNCHPAD,"_1",
+                        TextureMapping.cube(TextureMapping.getBlockTexture(ModBlocks.SEISMIC_LAUNCHPAD, "_1")),
+                        blockModelGenerators.modelOutput
+                )
+        );
+
+        MultiVariant Charge2 = BlockModelGenerators.plainVariant(
+                ModelTemplates.CUBE_ALL.createWithSuffix(
+                        ModBlocks.SEISMIC_LAUNCHPAD,"_2",
+                        TextureMapping.cube(TextureMapping.getBlockTexture(ModBlocks.SEISMIC_LAUNCHPAD, "_2")),
+                        blockModelGenerators.modelOutput
+                )
+        );
+
+        MultiVariant Charge3 = BlockModelGenerators.plainVariant(
+                ModelTemplates.CUBE_ALL.createWithSuffix(
+                        ModBlocks.SEISMIC_LAUNCHPAD,"_3",
+                        TextureMapping.cube(TextureMapping.getBlockTexture(ModBlocks.SEISMIC_LAUNCHPAD, "_3")),
+                        blockModelGenerators.modelOutput
+                )
+        );
+
         blockModelGenerators.createTrivialCube(ModBlocks.AETHERITE_BLOCK);
         blockModelGenerators.createTrivialCube(ModBlocks.RAW_AETHERITE_BLOCK);
         blockModelGenerators.createTrivialCube(ModBlocks.AETHERITE_ORE);
@@ -36,6 +72,19 @@ public class ModModelProvider extends FabricModelProvider {
                                 .put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(block, "_side")),
                         ModelTemplates.CUBE_BOTTOM_TOP
                 )
+        );
+        blockModelGenerators.blockStateOutput.accept(
+                MultiVariantGenerator.dispatch(ModBlocks.SEISMIC_LAUNCHPAD)
+                        .with(PropertyDispatch.initial(SeismicLaunchpadBlock.CHARGE)
+                                .select(0, Charge0)
+                                .select(1, Charge1)
+                                .select(2, Charge2)
+                                .select(3, Charge3)
+                        )
+        );
+        blockModelGenerators.registerSimpleItemModel(
+                ModBlocks.SEISMIC_LAUNCHPAD,
+                ModelLocationUtils.getModelLocation(ModBlocks.SEISMIC_LAUNCHPAD,"_0")
         );
 
 

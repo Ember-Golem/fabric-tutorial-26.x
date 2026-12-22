@@ -31,6 +31,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.CHISEL);
                         output.accept(ModItems.SEISMIC_DOWSING_ROD);
                         output.accept(ModBlocks.MAGIC_BLOCK);
+                        output.accept(ModBlocks.SEISMIC_LAUNCHPAD);
                     })
                     .build()
             );
