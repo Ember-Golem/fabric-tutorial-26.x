@@ -5,6 +5,9 @@
   "block.tutorialmod.deepslate_resonance_ore": "Deepslate Resonance Ore",
   "item.tutorialmod.chisel": "Chisel",
   "item.tutorialmod.seismic_dowsing_rod": "Seismic Dowsing Rod",
+  "item.tutorialmod.strawberry": "Strawberry",
+  "item.tutorialmod.aetherite_berry": "Aetherite Berry",
+  "item.tutorialmod.aetherite_spores": "Aetherite Spores",
 
 
   "item.tutorialmod.raw_aetherite": "Raw Aetherite",
@@ -19,5 +22,9 @@
 
 
   "creativemodetab.tutorialmod.aetherite_items": "Aetherite Items",
-  "creativemodetab.tutorialmod.resonance_items": "Resonance Items"
+  "creativemodetab.tutorialmod.resonance_items": "Resonance Items",
+
+
+  "tooltip.tutorialmod.chisel": "Press §eShift§r for more info",
+  "tooltip.tutorialmod.chisel.shift_down": "consumes a resonance shard to change some blocks into other blocks"
 }

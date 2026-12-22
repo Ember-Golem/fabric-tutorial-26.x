@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "charge=0": {
+      "model": "tutorialmod:block/seismic_launchpad_0"
+    },
+    "charge=1": {
+      "model": "tutorialmod:block/seismic_launchpad_1"
+    },
+    "charge=2": {
+      "model": "tutorialmod:block/seismic_launchpad_2"
+    },
+    "charge=3": {
+      "model": "tutorialmod:block/seismic_launchpad_3"
+    }
+  }
+}

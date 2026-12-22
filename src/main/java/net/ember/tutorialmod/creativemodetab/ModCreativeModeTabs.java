@@ -2,7 +2,6 @@ package net.ember.tutorialmod.creativemodetab;
 
 import net.ember.tutorialmod.TutorialMod;
 import net.ember.tutorialmod.blocks.ModBlocks;
-import net.ember.tutorialmod.blocks.custom.MagicBlock;
 import net.ember.tutorialmod.item.ModItems;
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
 import net.minecraft.core.Registry;
@@ -32,6 +31,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.SEISMIC_DOWSING_ROD);
                         output.accept(ModBlocks.MAGIC_BLOCK);
                         output.accept(ModBlocks.SEISMIC_LAUNCHPAD);
+                        output.accept(ModItems.AETHERITE_BERRY);
+                        output.accept(ModItems.AETHERITE_SPORES);
                     })
                     .build()
             );

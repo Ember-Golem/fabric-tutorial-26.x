@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "aetherite",
+  "key": {
+    "B": "tutorialmod:aetherite_ingot",
+    "C": "tutorialmod:infused_aetherite_core",
+    "R": "tutorialmod:resonance_shard"
+  },
+  "pattern": [
+    "RBR",
+    "RCR",
+    "RBR"
+  ],
+  "result": {
+    "id": "tutorialmod:magic_block"
+  }
+}
