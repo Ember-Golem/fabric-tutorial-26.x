@@ -17,6 +17,8 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
     protected void addTags(HolderLookup.Provider registries) {
         valueLookupBuilder(BlockTags.MINEABLE_WITH_PICKAXE)
                 .add(ModBlocks.AETHERITE_BLOCK)
+                .add(ModBlocks.AETHERITE_STAIRS)
+                .add(ModBlocks.AETHERITE_SLAB)
                 .add(ModBlocks.AETHERITE_ORE)
                 .add(ModBlocks.DEEPSLATE_AETHERITE_ORE)
                 .add(ModBlocks.RAW_AETHERITE_BLOCK)
@@ -32,5 +34,10 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
         valueLookupBuilder(BlockTags.NEEDS_IRON_TOOL)
                 .add(ModBlocks.RESONANCE_ORE)
                 .add(ModBlocks.DEEPSLATE_RESONANCE_ORE);
+
+        valueLookupBuilder(BlockTags.STAIRS).add(ModBlocks.AETHERITE_STAIRS);
+        valueLookupBuilder(BlockTags.SLABS).add(ModBlocks.AETHERITE_SLAB);
+        valueLookupBuilder(BlockTags.BUTTONS).add(ModBlocks.AETHERITE_BUTTON);
+        valueLookupBuilder(BlockTags.PRESSURE_PLATES).add(ModBlocks.AETHERITE_PRESSURE_PLATE);
     }
 }

@@ -57,7 +57,7 @@ public class ModModelProvider extends FabricModelProvider {
                 )
         );
 
-        blockModelGenerators.createTrivialCube(ModBlocks.AETHERITE_BLOCK);
+        //blockModelGenerators.createTrivialCube(ModBlocks.AETHERITE_BLOCK);
         blockModelGenerators.createTrivialCube(ModBlocks.RAW_AETHERITE_BLOCK);
         blockModelGenerators.createTrivialCube(ModBlocks.AETHERITE_ORE);
         blockModelGenerators.createTrivialCube(ModBlocks.DEEPSLATE_AETHERITE_ORE);
@@ -86,6 +86,12 @@ public class ModModelProvider extends FabricModelProvider {
                 ModBlocks.SEISMIC_LAUNCHPAD,
                 ModelLocationUtils.getModelLocation(ModBlocks.SEISMIC_LAUNCHPAD,"_0")
         );
+
+        blockModelGenerators.family(ModBlocks.AETHERITE_BLOCK)
+                .stairs(ModBlocks.AETHERITE_STAIRS)
+                .button(ModBlocks.AETHERITE_BUTTON)
+                .pressurePlate(ModBlocks.AETHERITE_PRESSURE_PLATE)
+                .slab(ModBlocks.AETHERITE_SLAB);
 
 
     }

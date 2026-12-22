@@ -19,6 +19,15 @@ public class ModBlockLootTableProvider extends FabricBlockLootSubProvider {
         dropSelf(ModBlocks.RAW_AETHERITE_BLOCK);
         dropSelf(ModBlocks.MAGIC_BLOCK);
         dropSelf(ModBlocks.SEISMIC_LAUNCHPAD);
+        dropSelf(ModBlocks.AETHERITE_STAIRS);
+        dropSelf(ModBlocks.AETHERITE_BUTTON);
+        dropSelf(ModBlocks.AETHERITE_PRESSURE_PLATE);
+
+
+
+        add(ModBlocks.AETHERITE_SLAB,this::createSlabItemTable);
+
+
         add(ModBlocks.AETHERITE_ORE,createOreDrop(ModBlocks.AETHERITE_BLOCK, ModItems.RAW_AETHERITE));
         add(ModBlocks.DEEPSLATE_AETHERITE_ORE,createOreDrop(ModBlocks.DEEPSLATE_AETHERITE_ORE, ModItems.RAW_AETHERITE));
         add(ModBlocks.RESONANCE_ORE,createOreDrop(ModBlocks.RESONANCE_ORE, ModItems.RAW_RESONANCE_SHARD));

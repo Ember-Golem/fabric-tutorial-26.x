@@ -1,6 +1,8 @@
 {
   "values": [
     "tutorialmod:aetherite_block",
+    "tutorialmod:aetherite_stairs",
+    "tutorialmod:aetherite_slab",
     "tutorialmod:aetherite_ore",
     "tutorialmod:deepslate_aetherite_ore",
     "tutorialmod:raw_aetherite_block",

@@ -10,16 +10,19 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.server.packs.PackResources;
 import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.component.TooltipDisplay;
-import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.DropExperienceBlock;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.BlockSetType;
+import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
+import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.level.material.PushReaction;
 
 import java.util.function.Consumer;
 import java.util.function.Function;
@@ -30,6 +33,29 @@ public class ModBlocks {
             .strength(4f)
             .requiresCorrectToolForDrops()
             .sound(SoundType.NETHERITE_BLOCK)));
+
+    public static final Block AETHERITE_STAIRS = registerBlock("aetherite_stairs",properties -> new StairBlock(ModBlocks.AETHERITE_BLOCK.defaultBlockState(),
+            properties
+            .strength(3f)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.NETHERITE_BLOCK)));
+
+    public static final Block AETHERITE_SLAB = registerBlock("aetherite_slab",properties -> new SlabBlock(properties
+                    .strength(3f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.NETHERITE_BLOCK)));
+
+    public static final Block AETHERITE_BUTTON = registerBlock("aetherite_button",properties -> new ButtonBlock(BlockSetType.IRON,20,properties
+            .strength(2f)
+            .sound(SoundType.NETHERITE_BLOCK)));
+
+    public static final Block AETHERITE_PRESSURE_PLATE = registerBlock("aetherite_pressure_plate",properties -> new PressurePlateBlock(BlockSetType.IRON,properties
+            .mapColor(MapColor.COLOR_BLUE)
+            .forceSolidOn()
+            .instrument(NoteBlockInstrument.BASEDRUM)
+            .noCollision()
+            .strength(0.5F)
+            .pushReaction(PushReaction.DESTROY)));
 
     public static final Block RAW_AETHERITE_BLOCK = registerBlock("raw_aetherite_block",properties -> new Block(properties
             .strength(3f)

@@ -1,4 +1,8 @@
 // 26.1.2	-999999999-01-01T00:00:00	Tutorial Mod/Tags for minecraft:block
-afb1e86585ed6459f9cc7d6e43ee9a0e8afc06b0 data/minecraft/tags/block/mineable/pickaxe.json
+cbf6901a011d880abfa4dc27df206df93e1a47f2 data/minecraft/tags/block/buttons.json
+bc118b2f97fc4a10878d0b123dd1b0ddec6b30a6 data/minecraft/tags/block/mineable/pickaxe.json
 98dd22d2de81f960f969b567d3c35e79ff206199 data/minecraft/tags/block/needs_diamond_tool.json
 42b038c1a89ed85acfbf5227f3fb70e09dca1778 data/minecraft/tags/block/needs_iron_tool.json
+9e1d2c3fdbfd61227ef09f966ba258f264648113 data/minecraft/tags/block/pressure_plates.json
+32245d45ec8f913a9c2a148f276ecaade2e704b2 data/minecraft/tags/block/slabs.json
+5dcb584a088fa2eca2ce8f46caac333b64c4abbc data/minecraft/tags/block/stairs.json

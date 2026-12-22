@@ -33,6 +33,11 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.SEISMIC_LAUNCHPAD);
                         output.accept(ModItems.AETHERITE_BERRY);
                         output.accept(ModItems.AETHERITE_SPORES);
+                        output.accept(ModBlocks.AETHERITE_STAIRS);
+                        output.accept(ModBlocks.AETHERITE_SLAB);
+                        output.accept(ModBlocks.AETHERITE_BUTTON);
+                        output.accept(ModBlocks.AETHERITE_PRESSURE_PLATE);
+
                     })
                     .build()
             );

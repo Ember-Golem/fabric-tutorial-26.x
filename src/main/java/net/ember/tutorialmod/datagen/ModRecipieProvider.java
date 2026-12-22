@@ -10,6 +10,7 @@ import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.CookingBookCategory;
+import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.ItemLike;
 
 import java.util.List;
@@ -90,7 +91,17 @@ public class ModRecipieProvider extends FabricRecipeProvider {
                         .save(output);
 
 
+                stairBuilder(ModBlocks.AETHERITE_STAIRS, Ingredient.of(ModBlocks.AETHERITE_BLOCK))
+                        .unlockedBy(getHasName(ModBlocks.AETHERITE_BLOCK),has(ModBlocks.AETHERITE_BLOCK))
+                        .group("aetherite")
+                        .save(output);
+                slab(RecipeCategory.BUILDING_BLOCKS,ModBlocks.AETHERITE_SLAB,ModBlocks.AETHERITE_BLOCK);
 
+                buttonBuilder(ModBlocks.AETHERITE_BUTTON,Ingredient.of(ModBlocks.AETHERITE_BLOCK))
+                        .unlockedBy(getHasName(ModBlocks.AETHERITE_BLOCK),has(ModBlocks.AETHERITE_BLOCK))
+                        .group("aetherite")
+                        .save(output);
+                pressurePlate(ModBlocks.AETHERITE_PRESSURE_PLATE,ModBlocks.AETHERITE_BLOCK);
             }
         };
     }
