@@ -8,16 +8,27 @@ import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.world.item.component.TooltipDisplay;
 
+import java.util.function.Consumer;
 import java.util.function.Function;
 
 public class ModItems {
 
-    public static final Item RESONANCE_SHARD = registeritem("resonance_shard", Item::new);
+    public static final Item RESONANCE_SHARD = registeritem("resonance_shard", properties -> new Item(properties){
+        @Override
+        public void appendHoverText(ItemStack itemStack, TooltipContext context, TooltipDisplay display, Consumer<Component> builder, TooltipFlag tooltipFlag) {
+            builder.accept(Component.translatable("tooltip.tutorialmod.resonance_shard"));
+            super.appendHoverText(itemStack, context, display, builder, tooltipFlag);
+        }
+    });
     public static final Item RAW_RESONANCE_SHARD = registeritem("raw_resonance_shard", Item::new);
     public static final Item AETHERITE_INGOT = registeritem("aetherite_ingot", Item::new);
     public static final Item RAW_AETHERITE = registeritem("raw_aetherite", Item::new);
@@ -26,7 +37,14 @@ public class ModItems {
     public static final Item AETHERITE_SPORES = registeritem("aetherite_spores", properties -> new Item(properties.stacksTo(16)));
 
     public static final Item STRAWBERRY = registeritem("strawberry",properties -> new Item(properties
-            .food(ModFoods.STRAWBERRY,ModFoods.STRAWBERRY_CONSUMABLE)));
+            .food(ModFoods.STRAWBERRY,ModFoods.STRAWBERRY_CONSUMABLE))
+    {
+        @Override
+        public void appendHoverText(ItemStack itemStack, TooltipContext context, TooltipDisplay display, Consumer<Component> builder, TooltipFlag tooltipFlag) {
+            builder.accept(Component.translatable("tooltip.tutorialmod.strawberry"));
+            super.appendHoverText(itemStack, context, display, builder, tooltipFlag);
+        }
+    });
     public static final Item AETHERITE_BERRY = registeritem("aetherite_berry",properties -> new Item(properties
             .food(ModFoods.AETHERITE_BERRY,ModFoods.AETHERITE_BERRY_CONSUMABLE)));
 

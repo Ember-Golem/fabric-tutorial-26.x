@@ -26,5 +26,9 @@
 
 
   "tooltip.tutorialmod.chisel": "Press §eShift§r for more info",
-  "tooltip.tutorialmod.chisel.shift_down": "consumes a resonance shard to change some blocks into other blocks"
+  "tooltip.tutorialmod.chisel.shift_down": "consumes a resonance shard to change some blocks into other blocks",
+  "tooltip.tutorialmod.resonance_shard": "Contains lots of Energy, Used For a lot of things",
+  "tooltip.tutorialmod.magic_block": "§2Magical§r Block it seems",
+  "tooltip.tutorialmod.seismic_launchpad": "Use Resonance Shard and step on it",
+  "tooltip.tutorialmod.strawberry": "This is delicious!"
 }
