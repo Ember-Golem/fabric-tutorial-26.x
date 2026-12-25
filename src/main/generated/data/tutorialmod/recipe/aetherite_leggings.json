@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "aetherite",
+  "key": {
+    "B": "tutorialmod:aetherite_ingot"
+  },
+  "pattern": [
+    "BBB",
+    "B B",
+    "B B"
+  ],
+  "result": {
+    "id": "tutorialmod:aetherite_leggings"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aetherite",
+  "key": {
+    "B": "tutorialmod:aetherite_ingot",
+    "R": "tutorialmod:resonance_shard"
+  },
+  "pattern": [
+    "RRR",
+    "RBR",
+    "RRR"
+  ],
+  "result": {
+    "id": "tutorialmod:vibranium_ingot"
+  }
+}

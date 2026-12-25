@@ -40,6 +40,19 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.AETHERITE_FENCE_GATE);
                         output.accept(ModBlocks.AETHERITE_WALL);
                         output.accept(ModBlocks.AETHERITE_PRESSURE_PLATE);
+                        output.accept(ModBlocks.AETHERITE_DOOR);
+                        output.accept(ModBlocks.AETHERITE_TRAPDOOR);
+                        output.accept(ModItems.VIBRANIUM_INGOT);
+                        output.accept(ModItems.AEHERITE_SWORD);
+                        output.accept(ModItems.AEHERITE_SHOVEL);
+                        output.accept(ModItems.AEHERITE_PICKAXE);
+                        output.accept(ModItems.AEHERITE_AXE);
+                        output.accept(ModItems.AEHERITE_SPEAR);
+                        output.accept(ModItems.AEHERITE_HELMET);
+                        output.accept(ModItems.AEHERITE_CHESTPLATE);
+                        output.accept(ModItems.AEHERITE_LEGGINGS);
+                        output.accept(ModItems.AEHERITE_BOOTS);
+                        output.accept(ModItems.AEHERITE_HOE);
 
                     })
                     .build()

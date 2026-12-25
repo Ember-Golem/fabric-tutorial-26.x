@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aetherite",
+  "key": {
+    "B": "minecraft:nether_star",
+    "V": "tutorialmod:vibranium_ingot"
+  },
+  "pattern": [
+    "VVV",
+    "VBV",
+    "VVV"
+  ],
+  "result": {
+    "id": "tutorialmod:infused_aetherite_core"
+  }
+}

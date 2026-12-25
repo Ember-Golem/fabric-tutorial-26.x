@@ -7,9 +7,9 @@
     "C": "minecraft:slime_block"
   },
   "pattern": [
-    " B ",
-    " C ",
-    " B "
+    "C",
+    "B",
+    "B"
   ],
   "result": {
     "id": "tutorialmod:seismic_launchpad"

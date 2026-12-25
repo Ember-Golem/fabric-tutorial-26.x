@@ -1,11 +1,21 @@
 // 26.1.2	-999999999-01-01T00:00:00	Tutorial Mod/Tags for minecraft:block
 cbf6901a011d880abfa4dc27df206df93e1a47f2 data/minecraft/tags/block/buttons.json
+5bb90392ac44d12893d74bfffd55642670a4a1ac data/minecraft/tags/block/doors.json
 6b8099367e1296ce53de477c5a5c601831f82bc7 data/minecraft/tags/block/fence_gates.json
 88ab17414f12a8a7b80e492a9175ded1d0f94806 data/minecraft/tags/block/fences.json
-bc118b2f97fc4a10878d0b123dd1b0ddec6b30a6 data/minecraft/tags/block/mineable/pickaxe.json
-98dd22d2de81f960f969b567d3c35e79ff206199 data/minecraft/tags/block/needs_diamond_tool.json
+74c4c4298cd14231fbdd0ee8166e22535a6a4e3b data/minecraft/tags/block/incorrect_for_diamond_tool.json
+74c4c4298cd14231fbdd0ee8166e22535a6a4e3b data/minecraft/tags/block/incorrect_for_gold_tool.json
+74c4c4298cd14231fbdd0ee8166e22535a6a4e3b data/minecraft/tags/block/incorrect_for_iron_tool.json
+74c4c4298cd14231fbdd0ee8166e22535a6a4e3b data/minecraft/tags/block/incorrect_for_netherite_tool.json
+74c4c4298cd14231fbdd0ee8166e22535a6a4e3b data/minecraft/tags/block/incorrect_for_stone_tool.json
+74c4c4298cd14231fbdd0ee8166e22535a6a4e3b data/minecraft/tags/block/incorrect_for_wooden_tool.json
+9838496cca3afcceff965d04c0e37e1b00b57268 data/minecraft/tags/block/mineable/pickaxe.json
+15c1cddc66c1f67bb9d389f4ee8d74d8b6e000dc data/minecraft/tags/block/needs_diamond_tool.json
 42b038c1a89ed85acfbf5227f3fb70e09dca1778 data/minecraft/tags/block/needs_iron_tool.json
 9e1d2c3fdbfd61227ef09f966ba258f264648113 data/minecraft/tags/block/pressure_plates.json
 32245d45ec8f913a9c2a148f276ecaade2e704b2 data/minecraft/tags/block/slabs.json
 5dcb584a088fa2eca2ce8f46caac333b64c4abbc data/minecraft/tags/block/stairs.json
+7e06bab400a1747ffa1071263ffbaae1833daa69 data/minecraft/tags/block/trapdoors.json
 28a4a076fb1dabab538e0621f54585dd85b599ec data/minecraft/tags/block/walls.json
+35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/tutorialmod/tags/block/incorrect_for_aetherite_tool.json
+f30a6367dbc22bbef01d6bf2a992f645005f83b5 data/tutorialmod/tags/block/need_aetherite_tool.json

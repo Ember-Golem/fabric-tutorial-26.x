@@ -45,6 +45,26 @@ public class ModRecipieProvider extends FabricRecipeProvider {
                         .group("aetherite")
                         .save(output);
 
+                shaped(RecipeCategory.MISC,ModItems.VIBRANIUM_INGOT)
+                        .pattern("RRR")
+                        .pattern("RBR")
+                        .pattern("RRR")
+                        .define('R',ModItems.RESONANCE_SHARD)
+                        .define('B',ModItems.AETHERITE_INGOT)
+                        .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
+                        .group("aetherite")
+                        .save(output);
+
+                shaped(RecipeCategory.MISC,ModItems.INFUSED_AETHERITE_CORE)
+                        .pattern("VVV")
+                        .pattern("VBV")
+                        .pattern("VVV")
+                        .define('V',ModItems.VIBRANIUM_INGOT)
+                        .define('B',Items.NETHER_STAR)
+                        .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
+                        .group("aetherite")
+                        .save(output);
+
                 shaped(RecipeCategory.TOOLS,ModItems.CHISEL)
                         .pattern(" R")
                         .pattern("B ")
@@ -75,11 +95,105 @@ public class ModRecipieProvider extends FabricRecipeProvider {
                         .save(output);
 
                 shaped(RecipeCategory.BUILDING_BLOCKS,ModBlocks.SEISMIC_LAUNCHPAD)
-                        .pattern(" B ")
-                        .pattern(" C ")
-                        .pattern(" B ")
+                        .pattern("C")
+                        .pattern("B")
+                        .pattern("B")
                         .define('B',ModItems.AETHERITE_INGOT)
                         .define('C',Items.SLIME_BLOCK)
+                        .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
+                        .group("aetherite")
+                        .save(output);
+
+                shaped(RecipeCategory.COMBAT,ModItems.AEHERITE_SWORD)
+                        .pattern("B")
+                        .pattern("B")
+                        .pattern("C")
+                        .define('B',ModItems.AETHERITE_INGOT)
+                        .define('C',Items.STICK)
+                        .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
+                        .group("aetherite")
+                        .save(output);
+
+                shaped(RecipeCategory.TOOLS,ModItems.AEHERITE_AXE)
+                        .pattern("BB")
+                        .pattern("CB")
+                        .pattern("C ")
+                        .define('B',ModItems.AETHERITE_INGOT)
+                        .define('C',Items.STICK)
+                        .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
+                        .group("aetherite")
+                        .save(output);
+
+                shaped(RecipeCategory.TOOLS,ModItems.AEHERITE_PICKAXE)
+                        .pattern("BBB")
+                        .pattern(" C ")
+                        .pattern(" C ")
+                        .define('B',ModItems.AETHERITE_INGOT)
+                        .define('C',Items.STICK)
+                        .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
+                        .group("aetherite")
+                        .save(output);
+
+                shaped(RecipeCategory.TOOLS,ModItems.AEHERITE_SHOVEL)
+                        .pattern("B")
+                        .pattern("C")
+                        .pattern("C")
+                        .define('B',ModItems.AETHERITE_INGOT)
+                        .define('C',Items.STICK)
+                        .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
+                        .group("aetherite")
+                        .save(output);
+
+                shaped(RecipeCategory.COMBAT,ModItems.AEHERITE_SPEAR)
+                        .pattern("  B")
+                        .pattern(" C ")
+                        .pattern("C  ")
+                        .define('B',ModItems.AETHERITE_INGOT)
+                        .define('C',Items.STICK)
+                        .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
+                        .group("aetherite")
+                        .save(output);
+
+                shaped(RecipeCategory.TOOLS,ModItems.AEHERITE_HOE)
+                        .pattern("BB")
+                        .pattern("C ")
+                        .pattern("C ")
+                        .define('B',ModItems.AETHERITE_INGOT)
+                        .define('C',Items.STICK)
+                        .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
+                        .group("aetherite")
+                        .save(output);
+
+                shaped(RecipeCategory.COMBAT,ModItems.AEHERITE_HELMET)
+                        .pattern("BBB")
+                        .pattern("B B")
+                        .define('B',ModItems.AETHERITE_INGOT)
+                        .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
+                        .group("aetherite")
+                        .save(output);
+
+                shaped(RecipeCategory.COMBAT,ModItems.AEHERITE_CHESTPLATE)
+                        .pattern("B B")
+                        .pattern("BBB")
+                        .pattern("BBB")
+                        .define('B',ModItems.AETHERITE_INGOT)
+                        .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
+                        .group("aetherite")
+                        .save(output);
+
+                shaped(RecipeCategory.COMBAT,ModItems.AEHERITE_LEGGINGS)
+                        .pattern("BBB")
+                        .pattern("B B")
+                        .pattern("B B")
+                        .define('B',ModItems.AETHERITE_INGOT)
+                        .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
+                        .group("aetherite")
+                        .save(output);
+
+                shaped(RecipeCategory.COMBAT,ModItems.AEHERITE_BOOTS)
+                        .pattern("B B")
+                        .pattern("B B")
+                        .define('B',ModItems.AETHERITE_INGOT)
                         .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
                         .group("aetherite")
                         .save(output);
@@ -112,6 +226,18 @@ public class ModRecipieProvider extends FabricRecipeProvider {
                         .group("aetherite")
                         .save(output);
                 wall(RecipeCategory.BUILDING_BLOCKS,ModBlocks.AETHERITE_WALL,ModBlocks.AETHERITE_BLOCK);
+
+                doorBuilder(ModBlocks.AETHERITE_DOOR,Ingredient.of(ModItems.AETHERITE_INGOT))
+                        .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
+                        .group("aetherite")
+                        .save(output);
+
+                doorBuilder(ModBlocks.AETHERITE_TRAPDOOR,Ingredient.of(ModItems.AETHERITE_INGOT))
+                        .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
+                        .group("aetherite")
+                        .save(output);
+
+
             }
         };
     }

@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_aetherite_ingot": {
+    "has_aetherite_block": {
       "conditions": {
         "items": [
           {
-            "items": "tutorialmod:aetherite_ingot"
+            "items": "tutorialmod:aetherite_block"
           }
         ]
       },
@@ -21,7 +21,7 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_aetherite_ingot"
+      "has_aetherite_block"
     ]
   ],
   "rewards": {

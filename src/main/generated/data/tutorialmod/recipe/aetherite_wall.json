@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "#": "tutorialmod:aetherite_ingot"
+    "#": "tutorialmod:aetherite_block"
   },
   "pattern": [
     "###",

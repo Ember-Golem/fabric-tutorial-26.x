@@ -25,10 +25,12 @@ public class ModBlockLootTableProvider extends FabricBlockLootSubProvider {
         dropSelf(ModBlocks.AETHERITE_FENCE_GATE);
         dropSelf(ModBlocks.AETHERITE_WALL);
         dropSelf(ModBlocks.AETHERITE_PRESSURE_PLATE);
+        dropSelf(ModBlocks.AETHERITE_TRAPDOOR);
 
 
 
         add(ModBlocks.AETHERITE_SLAB,this::createSlabItemTable);
+        add(ModBlocks.AETHERITE_DOOR,this::createDoorTable);
 
 
         add(ModBlocks.AETHERITE_ORE,createOreDrop(ModBlocks.AETHERITE_BLOCK, ModItems.RAW_AETHERITE));

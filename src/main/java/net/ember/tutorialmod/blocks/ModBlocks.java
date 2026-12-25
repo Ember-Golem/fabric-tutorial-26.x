@@ -61,14 +61,29 @@ public class ModBlocks {
 
     public static final Block AETHERITE_FENCE = registerBlock("aetherite_fence",properties -> new FenceBlock(properties
             .strength(3f)
+            .requiresCorrectToolForDrops()
             .sound(SoundType.NETHERITE_BLOCK)));
 
     public static final Block AETHERITE_FENCE_GATE = registerBlock("aetherite_fence_gate",properties -> new FenceGateBlock(WoodType.OAK,properties
             .strength(3f)
+            .requiresCorrectToolForDrops()
             .sound(SoundType.NETHERITE_BLOCK)));
 
     public static final Block AETHERITE_WALL = registerBlock("aetherite_wall",properties -> new WallBlock(properties
             .strength(3f)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.NETHERITE_BLOCK)));
+
+    public static final Block AETHERITE_DOOR = registerBlock("aetherite_door",properties -> new DoorBlock(BlockSetType.IRON,properties
+            .strength(3f)
+            .noOcclusion()
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.NETHERITE_BLOCK)));
+
+    public static final Block AETHERITE_TRAPDOOR = registerBlock("aetherite_trapdoor",properties -> new TrapDoorBlock(BlockSetType.IRON,properties
+            .strength(3f)
+            .noOcclusion()
+            .requiresCorrectToolForDrops()
             .sound(SoundType.NETHERITE_BLOCK)));
 
     public static final Block RAW_AETHERITE_BLOCK = registerBlock("raw_aetherite_block",properties -> new Block(properties

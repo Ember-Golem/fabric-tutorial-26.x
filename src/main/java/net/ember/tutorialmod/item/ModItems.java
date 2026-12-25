@@ -11,11 +11,9 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.world.item.CreativeModeTabs;
-import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.world.item.*;
 import net.minecraft.world.item.component.TooltipDisplay;
+import net.minecraft.world.item.equipment.ArmorType;
 
 import java.util.function.Consumer;
 import java.util.function.Function;
@@ -33,6 +31,57 @@ public class ModItems {
     public static final Item AETHERITE_INGOT = registeritem("aetherite_ingot", Item::new);
     public static final Item RAW_AETHERITE = registeritem("raw_aetherite", Item::new);
     public static final Item INFUSED_AETHERITE_CORE = registeritem("infused_aetherite_core", Item::new);
+    public static final Item VIBRANIUM_INGOT = registeritem("vibranium_ingot",Item::new);
+
+
+    public static final Item AEHERITE_SWORD = registeritem("aetherite_sword",
+            properties -> new Item(properties.sword(
+            ModToolMaterials.AETHERITE,3f,-2.3f
+    )
+            .fireResistant()
+    ));
+    public static final Item AEHERITE_PICKAXE = registeritem("aetherite_pickaxe",properties -> new Item(properties.pickaxe(
+                    ModToolMaterials.AETHERITE,1f,-2.5f
+            )
+            .fireResistant()
+    ));
+    public static final Item AEHERITE_AXE = registeritem("aetherite_axe",properties -> new Item(properties.axe(
+                    ModToolMaterials.AETHERITE,5f,-2.9f
+            )
+            .fireResistant()
+    ));
+    public static final Item AEHERITE_SHOVEL = registeritem("aetherite_shovel",properties -> new Item(properties.shovel(
+                    ModToolMaterials.AETHERITE,1.5f,-3.0f
+            )
+            .fireResistant()
+    ));
+    public static final Item AEHERITE_HOE = registeritem("aetherite_hoe",properties -> new Item(properties.hoe(
+                    ModToolMaterials.AETHERITE,-4f,0f
+            )
+            .fireResistant()
+    ));
+    public static final Item AEHERITE_SPEAR = registeritem("aetherite_spear",properties -> new Item(properties.spear(
+                    ModToolMaterials.AETHERITE,1.2f,1.4f,0.3f,2.4f,8f,4.5f,5.1f,8.25f,4.6f
+            )
+            .fireResistant()
+    ));
+
+    public static final Item AEHERITE_HELMET = registeritem("aetherite_helmet",
+            properties -> new Item(properties.humanoidArmor(ModArmourMaterials.AETHERITE_ARMOR_MATERIAL, ArmorType.HELMET)
+                    .fireResistant()
+            ));
+    public static final Item AEHERITE_CHESTPLATE = registeritem("aetherite_chestplate",
+            properties -> new Item(properties.humanoidArmor(ModArmourMaterials.AETHERITE_ARMOR_MATERIAL, ArmorType.CHESTPLATE)
+                    .fireResistant()
+            ));
+    public static final Item AEHERITE_LEGGINGS = registeritem("aetherite_leggings",
+            properties -> new Item(properties.humanoidArmor(ModArmourMaterials.AETHERITE_ARMOR_MATERIAL, ArmorType.LEGGINGS)
+                    .fireResistant()
+            ));
+    public static final Item AEHERITE_BOOTS = registeritem("aetherite_boots",
+            properties -> new Item(properties.humanoidArmor(ModArmourMaterials.AETHERITE_ARMOR_MATERIAL, ArmorType.BOOTS)
+                    .fireResistant()
+            ));
 
     public static final Item AETHERITE_SPORES = registeritem("aetherite_spores", properties -> new Item(properties.stacksTo(16)));
 
@@ -78,11 +127,24 @@ public class ModItems {
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.TOOLS_AND_UTILITIES).register(output -> {
             output.accept(CHISEL);
             output.accept(SEISMIC_DOWSING_ROD);
+            output.accept(ModItems.AEHERITE_SWORD);
+            output.accept(ModItems.AEHERITE_SHOVEL);
+            output.accept(ModItems.AEHERITE_PICKAXE);
+            output.accept(ModItems.AEHERITE_AXE);
+            output.accept(ModItems.AEHERITE_SPEAR);
+            output.accept(ModItems.AEHERITE_HOE);
         });
 
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS).register(output ->{
             output.accept(STRAWBERRY);
             output.accept(AETHERITE_BERRY);
+        });
+
+        CreativeModeTabEvents.modifyOutputEvent((CreativeModeTabs.COMBAT)).register(output -> {
+            output.accept(ModItems.AEHERITE_HELMET);
+            output.accept(ModItems.AEHERITE_CHESTPLATE);
+            output.accept(ModItems.AEHERITE_LEGGINGS);
+            output.accept(ModItems.AEHERITE_BOOTS);
         });
     }
 }

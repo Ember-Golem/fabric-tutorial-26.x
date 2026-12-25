@@ -2,6 +2,7 @@ package net.ember.tutorialmod.datagen;
 
 import net.ember.tutorialmod.blocks.ModBlocks;
 import net.ember.tutorialmod.blocks.custom.SeismicLaunchpadBlock;
+import net.ember.tutorialmod.item.ModArmourMaterials;
 import net.ember.tutorialmod.item.ModItems;
 import net.fabricmc.fabric.api.client.datagen.v1.provider.FabricModelProvider;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
@@ -96,6 +97,9 @@ public class ModModelProvider extends FabricModelProvider {
                 .wall(ModBlocks.AETHERITE_WALL)
                 .slab(ModBlocks.AETHERITE_SLAB);
 
+        blockModelGenerators.createDoor(ModBlocks.AETHERITE_DOOR);
+        blockModelGenerators.createTrapdoor(ModBlocks.AETHERITE_TRAPDOOR);
+
 
 
     }
@@ -111,10 +115,26 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerators.generateFlatItem(ModItems.STRAWBERRY, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.AETHERITE_BERRY, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.AETHERITE_SPORES, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.VIBRANIUM_INGOT, ModelTemplates.FLAT_ITEM);
 
 
         itemModelGenerators.generateFlatItem(ModItems.CHISEL, ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.SEISMIC_DOWSING_ROD, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.AEHERITE_SWORD, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.AEHERITE_AXE, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.AEHERITE_PICKAXE, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.AEHERITE_HOE, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.AEHERITE_SHOVEL, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.AEHERITE_SPEAR, ModelTemplates.FLAT_HANDHELD_ITEM);
+
+        itemModelGenerators.generateTrimmableItem(ModItems.AEHERITE_HELMET, ModArmourMaterials.AETHERITE_KEY,
+                ItemModelGenerators.TRIM_PREFIX_HELMET,false);
+        itemModelGenerators.generateTrimmableItem(ModItems.AEHERITE_CHESTPLATE, ModArmourMaterials.AETHERITE_KEY,
+                ItemModelGenerators.TRIM_PREFIX_CHESTPLATE,false);
+        itemModelGenerators.generateTrimmableItem(ModItems.AEHERITE_LEGGINGS, ModArmourMaterials.AETHERITE_KEY,
+                ItemModelGenerators.TRIM_PREFIX_LEGGINGS,false);
+        itemModelGenerators.generateTrimmableItem(ModItems.AEHERITE_BOOTS, ModArmourMaterials.AETHERITE_KEY,
+                ItemModelGenerators.TRIM_PREFIX_BOOTS,false);
 
     }
 }

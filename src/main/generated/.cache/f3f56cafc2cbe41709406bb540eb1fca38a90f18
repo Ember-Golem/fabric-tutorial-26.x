@@ -1,2 +1,13 @@
 // 26.1.2	-999999999-01-01T00:00:00	Tutorial Mod/Tags for minecraft:item
+919e87250ba7bfe2d3f5d8a58031e50bec6ac324 data/minecraft/tags/item/axes.json
+7f97d9d65ecc77a90d0a457c377b23f97db70851 data/minecraft/tags/item/chest_armor.json
+1ec7c982046ffe130109df586c7ac5225e7ee247 data/minecraft/tags/item/foot_armor.json
+8df187c64cfa84223a66f21d6fa7d64941c18f8c data/minecraft/tags/item/head_armor.json
+6f84c53bb6678687ce48f7988535b0920c077f7a data/minecraft/tags/item/hoes.json
+8bc75d087ab18b5c67fbf9f0ac5e68cbdfb3db8c data/minecraft/tags/item/leg_armor.json
+3ad29c45284a746189263b4ac1c3effd811c99e7 data/minecraft/tags/item/pickaxes.json
+1d1bf28b286bb0d7a331f686c74ec2790732d1bb data/minecraft/tags/item/shovels.json
+c61548e461df51005d90e4cfb50fa1b331d07577 data/minecraft/tags/item/spears.json
+bbd36d064ec99d2e63f3bc18ce57d165d5f29df6 data/minecraft/tags/item/swords.json
+dc7bdb6f88eee7b0b430871a3973ffd9e7b17864 data/tutorialmod/tags/item/aetherite_repair.json
 0db74278d08852245113230b04351005d2562303 data/tutorialmod/tags/item/transformable_items.json

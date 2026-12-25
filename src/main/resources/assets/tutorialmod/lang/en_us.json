@@ -8,6 +8,19 @@
   "item.tutorialmod.strawberry": "Strawberry",
   "item.tutorialmod.aetherite_berry": "Aetherite Berry",
   "item.tutorialmod.aetherite_spores": "Aetherite Spores",
+  "item.tutorialmod.vibranium_ingot": "Vibranium Ingot",
+  "item.tutorialmod.aetherite_sword": "Aetherite Sword",
+  "item.tutorialmod.aetherite_pickaxe": "Aethrite Pickaxe",
+  "item.tutorialmod.aetherite_axe": "Aethrite Axe",
+  "item.tutorialmod.aetherite_hoe": "Aethrite Hoe",
+  "item.tutorialmod.aetherite_shovel": "Aethrite Shovel",
+  "item.tutorialmod.aetherite_spear": "Aethrite Spear",
+
+
+  "item.tutorialmod.aetherite_helmet": "Aethrite Helmet",
+  "item.tutorialmod.aetherite_chestplate": "Aethrite Chestplate",
+  "item.tutorialmod.aetherite_leggings": "Aethrite Leggings",
+  "item.tutorialmod.aetherite_boots": "Aethrite Boots",
 
 
   "item.tutorialmod.raw_aetherite": "Raw Aetherite",
@@ -19,6 +32,8 @@
   "block.tutorialmod.aetherite_fence": "Aetherite Fence",
   "block.tutorialmod.aetherite_fence_gate": "Aetherite Fence Gate",
   "block.tutorialmod.aetherite_wall": "Aetherite Wall",
+  "block.tutorialmod.aetherite_door": "Aetherite Door",
+  "block.tutorialmod.aetherite_trapdoor": "Aetherite Trapdoor",
   "block.tutorialmod.aetherite_button": "Aetherite Button",
   "block.tutorialmod.aetherite_pressure_plate": "Aetherite Pressure Plate",
   "block.tutorialmod.raw_aetherite_block": "Block Of Raw Aetherite",

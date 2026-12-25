@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "tutorialmod:aetherite"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "tutorialmod:aetherite"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "tutorialmod:aetherite"
+      }
+    ]
+  }
+}
