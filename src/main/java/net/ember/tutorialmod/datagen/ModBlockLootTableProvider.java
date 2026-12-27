@@ -26,6 +26,7 @@ public class ModBlockLootTableProvider extends FabricBlockLootSubProvider {
         dropSelf(ModBlocks.AETHERITE_WALL);
         dropSelf(ModBlocks.AETHERITE_PRESSURE_PLATE);
         dropSelf(ModBlocks.AETHERITE_TRAPDOOR);
+        dropSelf(ModBlocks.AETHERITE_LAMP);
 
 
 

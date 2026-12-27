@@ -9,7 +9,8 @@ cbf6901a011d880abfa4dc27df206df93e1a47f2 data/minecraft/tags/block/buttons.json
 74c4c4298cd14231fbdd0ee8166e22535a6a4e3b data/minecraft/tags/block/incorrect_for_netherite_tool.json
 74c4c4298cd14231fbdd0ee8166e22535a6a4e3b data/minecraft/tags/block/incorrect_for_stone_tool.json
 74c4c4298cd14231fbdd0ee8166e22535a6a4e3b data/minecraft/tags/block/incorrect_for_wooden_tool.json
-9838496cca3afcceff965d04c0e37e1b00b57268 data/minecraft/tags/block/mineable/pickaxe.json
+00cf6ca06601ed8e6dd7f10bd33196b405999fba data/minecraft/tags/block/lanterns.json
+8771867202802fad03ac3cca615de9ebeb9916c0 data/minecraft/tags/block/mineable/pickaxe.json
 15c1cddc66c1f67bb9d389f4ee8d74d8b6e000dc data/minecraft/tags/block/needs_diamond_tool.json
 42b038c1a89ed85acfbf5227f3fb70e09dca1778 data/minecraft/tags/block/needs_iron_tool.json
 9e1d2c3fdbfd61227ef09f966ba258f264648113 data/minecraft/tags/block/pressure_plates.json
@@ -18,4 +19,4 @@ cbf6901a011d880abfa4dc27df206df93e1a47f2 data/minecraft/tags/block/buttons.json
 7e06bab400a1747ffa1071263ffbaae1833daa69 data/minecraft/tags/block/trapdoors.json
 28a4a076fb1dabab538e0621f54585dd85b599ec data/minecraft/tags/block/walls.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/tutorialmod/tags/block/incorrect_for_aetherite_tool.json
-f30a6367dbc22bbef01d6bf2a992f645005f83b5 data/tutorialmod/tags/block/need_aetherite_tool.json
+81263ad3a7d21199432b9fd54c66cd305da0bc86 data/tutorialmod/tags/block/need_aetherite_tool.json

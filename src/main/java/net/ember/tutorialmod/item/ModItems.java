@@ -83,6 +83,9 @@ public class ModItems {
                     .fireResistant()
             ));
 
+    public static final Item AETHERITE_HORSE_ARMOR = registeritem("aetherite_horse_armor",properties -> new Item(
+            properties.horseArmor(ModArmourMaterials.AETHERITE_ARMOR_MATERIAL)));
+
     public static final Item AETHERITE_SPORES = registeritem("aetherite_spores", properties -> new Item(properties.stacksTo(16)));
 
     public static final Item STRAWBERRY = registeritem("strawberry",properties -> new Item(properties

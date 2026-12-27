@@ -42,6 +42,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.AETHERITE_PRESSURE_PLATE);
                         output.accept(ModBlocks.AETHERITE_DOOR);
                         output.accept(ModBlocks.AETHERITE_TRAPDOOR);
+                        output.accept(ModBlocks.AETHERITE_LAMP);
                         output.accept(ModItems.VIBRANIUM_INGOT);
                         output.accept(ModItems.AEHERITE_SWORD);
                         output.accept(ModItems.AEHERITE_SHOVEL);
@@ -53,6 +54,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.AEHERITE_LEGGINGS);
                         output.accept(ModItems.AEHERITE_BOOTS);
                         output.accept(ModItems.AEHERITE_HOE);
+                        output.accept(ModItems.AETHERITE_HORSE_ARMOR);
 
                     })
                     .build()

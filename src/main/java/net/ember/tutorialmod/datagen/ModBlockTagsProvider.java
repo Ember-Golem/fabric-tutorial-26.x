@@ -37,7 +37,9 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.AETHERITE_DOOR)
                 .add(ModBlocks.AETHERITE_TRAPDOOR)
                 .add(ModBlocks.MAGIC_BLOCK)
-                .add(ModBlocks.SEISMIC_LAUNCHPAD);
+                .add(ModBlocks.SEISMIC_LAUNCHPAD)
+                .add(ModBlocks.AETHERITE_LAMP);
+
 
         valueLookupBuilder(BlockTags.NEEDS_DIAMOND_TOOL)
                 .add(ModBlocks.AETHERITE_ORE)
@@ -58,8 +60,12 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
         valueLookupBuilder(BlockTags.DOORS).add(ModBlocks.AETHERITE_DOOR);
         valueLookupBuilder(BlockTags.TRAPDOORS).add(ModBlocks.AETHERITE_TRAPDOOR);
 
+        valueLookupBuilder(BlockTags.LANTERNS).add(ModBlocks.AETHERITE_LAMP);
+
         valueLookupBuilder(ModTags.Blocks.NEED_AETHERITE_TOOL)
+                .add(ModBlocks.AETHERITE_LAMP)
                 .add(ModBlocks.MAGIC_BLOCK);
+
         valueLookupBuilder(ModTags.Blocks.INCORRECT_FOR_AETHERITE_TOOL);
 
 

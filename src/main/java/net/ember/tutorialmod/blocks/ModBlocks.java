@@ -2,6 +2,7 @@ package net.ember.tutorialmod.blocks;
 
 import com.mojang.datafixers.types.Func;
 import net.ember.tutorialmod.TutorialMod;
+import net.ember.tutorialmod.blocks.custom.AetheriteLampBlock;
 import net.ember.tutorialmod.blocks.custom.MagicBlock;
 import net.ember.tutorialmod.blocks.custom.SeismicLaunchpadBlock;
 import net.minecraft.core.Registry;
@@ -122,6 +123,13 @@ public class ModBlocks {
             .noOcclusion()
             .lightLevel(state -> state.getValue(SeismicLaunchpadBlock.CHARGE)*5)
             .sound(SoundType.AMETHYST)), Component.translatable("tooltip.tutorialmod.seismic_launchpad"));
+
+    public static final Block AETHERITE_LAMP = registerBlock("aetherite_lamp",properties ->
+            new AetheriteLampBlock(properties.
+                    strength(2f)
+                    .requiresCorrectToolForDrops()
+                    .lightLevel(state -> state.getValue(AetheriteLampBlock.CLICKED) ? 15 : 0)
+            ));
 
 
     private static Block registerBlock(String name , Function<BlockBehaviour.Properties,Block>function, Component... tooltips){

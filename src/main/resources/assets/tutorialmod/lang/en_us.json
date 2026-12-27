@@ -21,6 +21,7 @@
   "item.tutorialmod.aetherite_chestplate": "Aethrite Chestplate",
   "item.tutorialmod.aetherite_leggings": "Aethrite Leggings",
   "item.tutorialmod.aetherite_boots": "Aethrite Boots",
+  "item.tutorialmod.aetherite_horse_armor": "Aethrite Horse Armor",
 
 
   "item.tutorialmod.raw_aetherite": "Raw Aetherite",
@@ -41,6 +42,7 @@
   "block.tutorialmod.deepslate_aetherite_ore": "Deepslate Aetherite Ore",
   "block.tutorialmod.magic_block": "Magic Block",
   "block.tutorialmod.seismic_launchpad": "Seismic Launchpad",
+  "block.tutorialmod.aetherite_lamp": "Aetherite Lamp",
 
 
   "creativemodetab.tutorialmod.aetherite_items": "Aetherite Items",

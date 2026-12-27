@@ -55,6 +55,17 @@ public class ModRecipieProvider extends FabricRecipeProvider {
                         .group("aetherite")
                         .save(output);
 
+                shaped(RecipeCategory.MISC,ModItems.VIBRANIUM_INGOT)
+                        .pattern("RRR")
+                        .pattern("RBR")
+                        .pattern("RRR")
+                        .define('R',ModItems.AETHERITE_INGOT)
+                        .define('B',ModItems.RESONANCE_SHARD)
+                        .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
+                        .unlockedBy(getHasName(ModItems.RESONANCE_SHARD),has(ModItems.RESONANCE_SHARD))
+                        .group("aetherite")
+                        .save(output);
+
                 shaped(RecipeCategory.MISC,ModItems.INFUSED_AETHERITE_CORE)
                         .pattern("VVV")
                         .pattern("VBV")

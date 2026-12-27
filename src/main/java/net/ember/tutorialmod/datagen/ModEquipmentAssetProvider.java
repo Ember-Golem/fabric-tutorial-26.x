@@ -28,6 +28,8 @@ public class ModEquipmentAssetProvider implements DataProvider {
         consumer.accept(ModArmourMaterials.AETHERITE_KEY,
                 EquipmentClientInfo.builder()
                         .addHumanoidLayers(Identifier.fromNamespaceAndPath(TutorialMod.MOD_ID,"aetherite"))
+                        .addLayers(EquipmentClientInfo.LayerType.HORSE_BODY,
+                        new EquipmentClientInfo.Layer(Identifier.fromNamespaceAndPath(TutorialMod.MOD_ID,"aetherite")))
                         .build());
     }
 

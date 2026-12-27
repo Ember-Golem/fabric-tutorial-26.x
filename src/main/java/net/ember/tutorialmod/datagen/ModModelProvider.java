@@ -1,6 +1,7 @@
 package net.ember.tutorialmod.datagen;
 
 import net.ember.tutorialmod.blocks.ModBlocks;
+import net.ember.tutorialmod.blocks.custom.AetheriteLampBlock;
 import net.ember.tutorialmod.blocks.custom.SeismicLaunchpadBlock;
 import net.ember.tutorialmod.item.ModArmourMaterials;
 import net.ember.tutorialmod.item.ModItems;
@@ -12,6 +13,9 @@ import net.minecraft.client.data.models.MultiVariant;
 import net.minecraft.client.data.models.blockstates.MultiVariantGenerator;
 import net.minecraft.client.data.models.blockstates.PropertyDispatch;
 import net.minecraft.client.data.models.model.*;
+import net.minecraft.client.renderer.block.dispatch.Variant;
+import net.minecraft.resources.Identifier;
+import net.minecraft.util.random.WeightedList;
 
 public class ModModelProvider extends FabricModelProvider {
     TextureMapping magicBlockTextures = new TextureMapping()
@@ -100,6 +104,19 @@ public class ModModelProvider extends FabricModelProvider {
         blockModelGenerators.createDoor(ModBlocks.AETHERITE_DOOR);
         blockModelGenerators.createTrapdoor(ModBlocks.AETHERITE_TRAPDOOR);
 
+        Identifier LampOffIdentifier = TexturedModel.CUBE.create(ModBlocks.AETHERITE_LAMP,blockModelGenerators.modelOutput);
+        Identifier LampOnIdentifier = blockModelGenerators.createSuffixedVariant(
+                ModBlocks.AETHERITE_LAMP,"_on",ModelTemplates.CUBE_ALL,TextureMapping::cube);
+
+        blockModelGenerators.blockStateOutput.accept(
+                MultiVariantGenerator.dispatch(ModBlocks.AETHERITE_LAMP).with(BlockModelGenerators.createBooleanModelDispatch(
+                        AetheriteLampBlock.CLICKED,
+                        new MultiVariant(WeightedList.<Variant>builder().add(new Variant(LampOnIdentifier)).build()),
+                        new MultiVariant(WeightedList.<Variant>builder().add(new Variant(LampOffIdentifier)).build())
+
+                ))
+        );
+
 
 
     }
@@ -116,6 +133,7 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerators.generateFlatItem(ModItems.AETHERITE_BERRY, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.AETHERITE_SPORES, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.VIBRANIUM_INGOT, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.AETHERITE_HORSE_ARMOR, ModelTemplates.FLAT_ITEM);
 
 
         itemModelGenerators.generateFlatItem(ModItems.CHISEL, ModelTemplates.FLAT_HANDHELD_ITEM);
