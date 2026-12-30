@@ -55,7 +55,7 @@ public class ModRecipieProvider extends FabricRecipeProvider {
                         .group("aetherite")
                         .save(output);
 
-                shaped(RecipeCategory.MISC,ModItems.VIBRANIUM_INGOT)
+                shaped(RecipeCategory.MISC,ModBlocks.AETHERITE_LAMP)
                         .pattern("RRR")
                         .pattern("RBR")
                         .pattern("RRR")

@@ -2,6 +2,7 @@ package net.ember.tutorialmod;
 
 import net.ember.tutorialmod.blocks.ModBlocks;
 import net.ember.tutorialmod.creativemodetab.ModCreativeModeTabs;
+import net.ember.tutorialmod.data.ModDataComponents;
 import net.ember.tutorialmod.item.ModItems;
 import net.ember.tutorialmod.registries.ModFuels;
 import net.fabricmc.api.ModInitializer;
@@ -25,6 +26,7 @@ public class TutorialMod implements ModInitializer {
 		ModItems.registerModItems();
 		ModBlocks.registerModBlocks();
 		ModFuels.registerFuels();
+		ModDataComponents.registerDataComponents();
 	}
 
 
