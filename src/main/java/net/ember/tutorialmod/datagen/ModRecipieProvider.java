@@ -126,6 +126,18 @@ public class ModRecipieProvider extends FabricRecipeProvider {
                         .group("aetherite")
                         .save(output);
 
+                shaped(RecipeCategory.MISC,ModItems.ECO_STAFF)
+                        .pattern("E")
+                        .pattern("R")
+                        .pattern("A")
+                        .define('A',ModItems.AETHERITE_INGOT)
+                        .define('R',ModItems.RESONANCE_SHARD)
+                        .define('E',Items.ECHO_SHARD)
+                        .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
+                        .unlockedBy(getHasName(Items.ECHO_SHARD),has(Items.ECHO_SHARD))
+                        .group("sculk")
+                        .save(output);
+
                 shaped(RecipeCategory.COMBAT,ModItems.AEHERITE_SWORD)
                         .pattern("B")
                         .pattern("B")

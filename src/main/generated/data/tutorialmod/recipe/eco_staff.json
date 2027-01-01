@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "sculk",
+  "key": {
+    "A": "tutorialmod:aetherite_ingot",
+    "E": "minecraft:echo_shard",
+    "R": "tutorialmod:resonance_shard"
+  },
+  "pattern": [
+    "E",
+    "R",
+    "A"
+  ],
+  "result": {
+    "id": "tutorialmod:eco_staff"
+  }
+}

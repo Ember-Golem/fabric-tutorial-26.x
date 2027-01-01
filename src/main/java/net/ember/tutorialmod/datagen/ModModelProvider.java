@@ -155,6 +155,7 @@ public class ModModelProvider extends FabricModelProvider {
                 ItemModelGenerators.TRIM_PREFIX_BOOTS,false);
         itemModelGenerators.createFlatItemModel(ModItems.AETHERITE_BOW,ModelTemplates.BOW);
         itemModelGenerators.generateBow(ModItems.AETHERITE_BOW);
+        itemModelGenerators.declareCustomModelItem(ModItems.ECO_STAFF);
 
     }
 }

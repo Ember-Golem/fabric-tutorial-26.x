@@ -90,7 +90,7 @@ public class ModItems {
             .durability(500)));
 
     public static final Item ECO_STAFF = registeritem("eco_staff",properties ->
-            new BowItem(properties.stacksTo(1)));
+            new Item(properties.stacksTo(1)));
 
     public static final Item AETHERITE_SPORES = registeritem("aetherite_spores", properties -> new Item(properties.stacksTo(16)));
 
