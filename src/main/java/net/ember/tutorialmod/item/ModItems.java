@@ -87,7 +87,10 @@ public class ModItems {
             properties.horseArmor(ModArmourMaterials.AETHERITE_ARMOR_MATERIAL)));
 
     public static final Item AETHERITE_BOW = registeritem("aetherite_bow",properties -> new BowItem(properties
-            .durability(500))
+            .durability(500)));
+
+    public static final Item ECO_STAFF = registeritem("eco_staff",properties ->
+            new BowItem(properties.stacksTo(1)));
 
     public static final Item AETHERITE_SPORES = registeritem("aetherite_spores", properties -> new Item(properties.stacksTo(16)));
 
@@ -151,6 +154,8 @@ public class ModItems {
             output.accept(ModItems.AEHERITE_CHESTPLATE);
             output.accept(ModItems.AEHERITE_LEGGINGS);
             output.accept(ModItems.AEHERITE_BOOTS);
+            output.accept(ModItems.AETHERITE_BOW);
+            output.accept(ModItems.ECO_STAFF);
         });
     }
 }

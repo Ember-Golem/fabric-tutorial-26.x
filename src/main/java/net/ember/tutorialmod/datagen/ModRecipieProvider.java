@@ -76,6 +76,17 @@ public class ModRecipieProvider extends FabricRecipeProvider {
                         .group("aetherite")
                         .save(output);
 
+                shaped(RecipeCategory.COMBAT,ModItems.AETHERITE_BOW)
+                        .pattern("VR ")
+                        .pattern("V B")
+                        .pattern("VR ")
+                        .define('B',ModItems.AETHERITE_INGOT)
+                        .define('R',Items.STICK)
+                        .define('V',Items.STRING)
+                        .unlockedBy(getHasName(ModItems.AETHERITE_INGOT),has(ModItems.AETHERITE_INGOT))
+                        .group("aetherite")
+                        .save(output);
+
                 shaped(RecipeCategory.TOOLS,ModItems.CHISEL)
                         .pattern(" R")
                         .pattern("B ")

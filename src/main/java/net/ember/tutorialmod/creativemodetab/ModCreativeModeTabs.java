@@ -55,6 +55,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.AEHERITE_BOOTS);
                         output.accept(ModItems.AEHERITE_HOE);
                         output.accept(ModItems.AETHERITE_HORSE_ARMOR);
+                        output.accept(ModItems.AETHERITE_BOW);
 
                     })
                     .build()

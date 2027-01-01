@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "aetherite",
+  "key": {
+    "B": "tutorialmod:aetherite_ingot",
+    "R": "minecraft:stick",
+    "V": "minecraft:string"
+  },
+  "pattern": [
+    "VR ",
+    "V B",
+    "VR "
+  ],
+  "result": {
+    "id": "tutorialmod:aetherite_bow"
+  }
+}

@@ -153,6 +153,8 @@ public class ModModelProvider extends FabricModelProvider {
                 ItemModelGenerators.TRIM_PREFIX_LEGGINGS,false);
         itemModelGenerators.generateTrimmableItem(ModItems.AEHERITE_BOOTS, ModArmourMaterials.AETHERITE_KEY,
                 ItemModelGenerators.TRIM_PREFIX_BOOTS,false);
+        itemModelGenerators.createFlatItemModel(ModItems.AETHERITE_BOW,ModelTemplates.BOW);
+        itemModelGenerators.generateBow(ModItems.AETHERITE_BOW);
 
     }
 }

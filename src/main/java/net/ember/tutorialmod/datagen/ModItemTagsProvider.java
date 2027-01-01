@@ -49,6 +49,9 @@ public class ModItemTagsProvider extends FabricTagsProvider.ItemTagsProvider {
                 .add(ModItems.AEHERITE_LEGGINGS);
         valueLookupBuilder(ItemTags.FOOT_ARMOR)
                 .add(ModItems.AEHERITE_BOOTS);
+
+        valueLookupBuilder(ItemTags.BOW_ENCHANTABLE)
+                .add(ModItems.AETHERITE_BOW);
     }
 
 
