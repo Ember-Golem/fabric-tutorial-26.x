@@ -138,6 +138,18 @@ public class ModRecipieProvider extends FabricRecipeProvider {
                         .group("sculk")
                         .save(output);
 
+                shaped(RecipeCategory.BUILDING_BLOCKS,ModBlocks.PEDESTAL)
+                        .pattern("R")
+                        .pattern("R")
+                        .pattern("E")
+                        .define('R',Items.SMOOTH_STONE_SLAB)
+                        .define('E',Items.SMOOTH_STONE)
+                        .unlockedBy(getHasName(Items.SMOOTH_STONE),has(Items.SMOOTH_STONE))
+                        .group("stone")
+                        .save(output);
+
+
+
                 shaped(RecipeCategory.COMBAT,ModItems.AEHERITE_SWORD)
                         .pattern("B")
                         .pattern("B")

@@ -38,7 +38,8 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.AETHERITE_TRAPDOOR)
                 .add(ModBlocks.MAGIC_BLOCK)
                 .add(ModBlocks.SEISMIC_LAUNCHPAD)
-                .add(ModBlocks.AETHERITE_LAMP);
+                .add(ModBlocks.AETHERITE_LAMP)
+                .add(ModBlocks.PEDESTAL);
 
 
         valueLookupBuilder(BlockTags.NEEDS_DIAMOND_TOOL)

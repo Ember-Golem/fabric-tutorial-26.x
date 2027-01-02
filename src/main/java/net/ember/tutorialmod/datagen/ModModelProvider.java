@@ -116,6 +116,7 @@ public class ModModelProvider extends FabricModelProvider {
 
                 ))
         );
+        blockModelGenerators.createNonTemplateModelBlock(ModBlocks.PEDESTAL);
 
 
 

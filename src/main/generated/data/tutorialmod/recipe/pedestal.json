@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "stone",
+  "key": {
+    "E": "minecraft:smooth_stone",
+    "R": "minecraft:smooth_stone_slab"
+  },
+  "pattern": [
+    "R",
+    "R",
+    "E"
+  ],
+  "result": {
+    "id": "tutorialmod:pedestal"
+  }
+}

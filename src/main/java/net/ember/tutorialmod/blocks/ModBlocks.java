@@ -4,6 +4,7 @@ import com.mojang.datafixers.types.Func;
 import net.ember.tutorialmod.TutorialMod;
 import net.ember.tutorialmod.blocks.custom.AetheriteLampBlock;
 import net.ember.tutorialmod.blocks.custom.MagicBlock;
+import net.ember.tutorialmod.blocks.custom.PedestalBlock;
 import net.ember.tutorialmod.blocks.custom.SeismicLaunchpadBlock;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -129,6 +130,13 @@ public class ModBlocks {
                     strength(2f)
                     .requiresCorrectToolForDrops()
                     .lightLevel(state -> state.getValue(AetheriteLampBlock.CLICKED) ? 15 : 0)
+            ));
+
+    public static final Block PEDESTAL = registerBlock("pedestal",properties ->
+            new PedestalBlock(properties
+                    .noOcclusion()
+                    .strength(3f)
+                    .requiresCorrectToolForDrops()
             ));
 
 

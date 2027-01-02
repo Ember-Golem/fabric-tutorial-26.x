@@ -1,6 +1,7 @@
 package net.ember.tutorialmod.item;
 
 import net.ember.tutorialmod.TutorialMod;
+import net.ember.tutorialmod.blocks.ModBlocks;
 import net.ember.tutorialmod.food.ModFoods;
 import net.ember.tutorialmod.item.custom.ChiselItem;
 import net.ember.tutorialmod.item.custom.SeismicDowsingRodItem;
@@ -142,6 +143,7 @@ public class ModItems {
             output.accept(ModItems.AEHERITE_AXE);
             output.accept(ModItems.AEHERITE_SPEAR);
             output.accept(ModItems.AEHERITE_HOE);
+            output.accept(ModBlocks.PEDESTAL);
         });
 
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS).register(output ->{

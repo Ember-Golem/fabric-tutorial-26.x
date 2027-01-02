@@ -10,7 +10,7 @@ cbf6901a011d880abfa4dc27df206df93e1a47f2 data/minecraft/tags/block/buttons.json
 74c4c4298cd14231fbdd0ee8166e22535a6a4e3b data/minecraft/tags/block/incorrect_for_stone_tool.json
 74c4c4298cd14231fbdd0ee8166e22535a6a4e3b data/minecraft/tags/block/incorrect_for_wooden_tool.json
 00cf6ca06601ed8e6dd7f10bd33196b405999fba data/minecraft/tags/block/lanterns.json
-8771867202802fad03ac3cca615de9ebeb9916c0 data/minecraft/tags/block/mineable/pickaxe.json
+34ca163991551266c5ea354cc6d489d4a9bb54aa data/minecraft/tags/block/mineable/pickaxe.json
 15c1cddc66c1f67bb9d389f4ee8d74d8b6e000dc data/minecraft/tags/block/needs_diamond_tool.json
 42b038c1a89ed85acfbf5227f3fb70e09dca1778 data/minecraft/tags/block/needs_iron_tool.json
 9e1d2c3fdbfd61227ef09f966ba258f264648113 data/minecraft/tags/block/pressure_plates.json
